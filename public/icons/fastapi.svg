@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="FastAPI">
+  <rect width="48" height="48" rx="10" fill="#05998B" fill-opacity="0.14"/>
+  <circle cx="24" cy="24" r="15" fill="none" stroke="#05998B" stroke-width="2"/>
+  <path d="M25.5 15l-7 11h5l-1.5 7 7-11h-5z" fill="#16C0A8"/>
+</svg>

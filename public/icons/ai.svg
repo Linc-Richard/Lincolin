@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Artificial Intelligence">
+  <rect width="48" height="48" rx="10" fill="#23D9F2" fill-opacity="0.1"/>
+  <g fill="none" stroke="#23D9F2" stroke-width="1.6" stroke-opacity="0.7">
+    <path d="M24 24L15 15M24 24l9-9M24 24l-9 9M24 24l9 9"/>
+  </g>
+  <circle cx="24" cy="24" r="4" fill="#23D9F2"/>
+  <circle cx="15" cy="15" r="2.6" fill="#A275FF"/>
+  <circle cx="33" cy="15" r="2.6" fill="#23D9F2" fill-opacity="0.8"/>
+  <circle cx="15" cy="33" r="2.6" fill="#23D9F2" fill-opacity="0.8"/>
+  <circle cx="33" cy="33" r="2.6" fill="#A275FF"/>
+</svg>
